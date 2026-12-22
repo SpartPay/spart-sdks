@@ -4,8 +4,10 @@ Spart webhook signature verification for Python. Standard library only.
 
 ## Install
 
+This package isn't published on PyPI yet. Install v0.1.0 from Git:
+
 ```bash
-pip install spart-sdk
+pip install "git+https://github.com/SpartPay/spart-sdks.git@9a98df50f46db61314578ce03d567767049ff0a2#subdirectory=python"
 ```
 
 ## Usage
